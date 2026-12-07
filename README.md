@@ -1,19 +1,11 @@
-# Luca · AI Engineering
+# Luca Krojer · AI Engineering
 
-Ich entwickle Anwendungen mit Sprachmodellen und automatisiere Abläufe, die sonst Handarbeit kosten. Drei meiner Projekte zeigen, wie ich dabei mit Coding-Agenten arbeite und wie ich die Ergebnisse prüfe.
+Ich entwickle Anwendungen mit Sprachmodellen, baue Werkzeuge für KI-Agenten und automatisiere Abläufe. Dabei arbeite ich mit Coding-Agenten und prüfe das Ergebnis an konkreten Fällen: Erwähnt ein Modell einen Anbieter von sich aus? Bleibt eine Antwort beim Antippen an ihrem Platz? Erkennt eine Dokumentenablage den richtigen Absender?
 
-### ki-suchergebnis.de
+| Projekt | Einblick in meine Arbeit |
+| --- | --- |
+| [ki-suchergebnis.de](https://github.com/lucakjr/portfolio-ki-suchergebnis) | Eine Kundenfrage an drei KI-Assistenten stellen und ihre Empfehlungen vergleichen. |
+| [Alexandria](https://github.com/lucakjr/portfolio-alexandria) | Lernpfade mit KI erstellen und die Lektionslogik unabhängig vom generierten Inhalt testen. |
+| [LifeOS](https://github.com/lucakjr/portfolio-lifeos) | Gescannte Dokumente automatisch einordnen und Dateien zwischen Windows und Android abgleichen. |
 
-Wenn jemand einen KI-Assistenten nach einem Anbieter fragt, welche Unternehmen nennt er tatsächlich? Für ki-suchergebnis.de habe ich einen Ablauf gebaut, der Fragen an ChatGPT, Gemini und Perplexity stellt und ihre Antworten auswertet. Über drei MCP-Server lassen sich die Werkzeuge direkt im Chat nutzen. Einer davon prüft, ob ein KI-Agent auf einer Website ein Angebot finden und den nächsten Schritt ausführen kann.
-
-[Produkt ansehen](https://ki-suchergebnis.de/) · [MCP-Werkzeuge und Beispielaufrufe](https://github.com/kisuchergebnisde/ki-plugins)
-
-### Alexandria
-
-Alexandria ist eine deutschsprachige Lern-App. Sie verbindet redaktionell zusammengestellte Lernpfade mit KI-generierten Inhalten. Ein Teil meiner Arbeit ist die Logik hinter einer Lektion. Automatisierte Tests prüfen unter anderem, wie die App auf eine Antwort reagiert, den Lernfortschritt speichert und die nächste Aufgabe auswählt.
-
-[Lern-App und Beispiele ansehen](https://alexandria-app.de/)
-
-### LifeOS
-
-Mit LifeOS organisiere ich Dokumente, Aufgaben und Termine auf Windows und Android. Beim Import eines gescannten Dokuments liest eine Texterkennung den Inhalt, damit die App die Ablage vorbereiten kann. Die Dokumente liegen als lokale Dateien vor. Einen verschlüsselten Abgleich im WLAN habe ich eingebaut, damit Laptop und Handy auch ohne Cloud-Dienst denselben Stand erreichen.
+Ich spreche Deutsch und Englisch. Für einen Austausch über meine Projekte erreichst du mich auf [LinkedIn](https://www.linkedin.com/in/luca-krojer-9b2302268/).
