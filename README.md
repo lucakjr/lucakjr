@@ -1,11 +1,11 @@
 # Luca Krojer · AI Engineering
 
-Ich entwickle Anwendungen mit Sprachmodellen, baue Werkzeuge für KI-Agenten und automatisiere Abläufe. Dabei arbeite ich mit Coding-Agenten und prüfe das Ergebnis an konkreten Fällen: Erwähnt ein Modell einen Anbieter von sich aus? Bleibt eine Antwort beim Antippen an ihrem Platz? Erkennt eine Dokumentenablage den richtigen Absender?
+I build applications with language models, develop tools for AI agents, and automate workflows. I work with coding agents and test the results against real use cases. Does an assistant recommend a company without being prompted by name? Can a document scanner tell the sender from another company mentioned on the page?
 
-| Projekt | Einblick in meine Arbeit |
+| Project | A closer look |
 | --- | --- |
-| [ki-suchergebnis.de](https://github.com/lucakjr/portfolio-ki-suchergebnis) | Eine Kundenfrage an drei KI-Assistenten stellen und ihre Empfehlungen vergleichen. |
-| [Alexandria](https://github.com/lucakjr/portfolio-alexandria) | Lernpfade mit KI erstellen und die Lektionslogik unabhängig vom generierten Inhalt testen. |
-| [LifeOS](https://github.com/lucakjr/portfolio-lifeos) | Gescannte Dokumente automatisch einordnen und Dateien zwischen Windows und Android abgleichen. |
+| [ki-suchergebnis.de](https://github.com/lucakjr/portfolio-ki-suchergebnis) | I compare how three AI assistants answer the same customer question and which companies they recommend. |
+| [Alexandria](https://github.com/lucakjr/portfolio-alexandria) | I build AI-generated learning paths and test how lessons behave. For example, answer choices stay in the same order throughout a single attempt. |
+| [LifeOS](https://github.com/lucakjr/portfolio-lifeos) | I automate the filing of scanned documents and sync files between Windows and Android. |
 
-Ich spreche Deutsch und Englisch. Für einen Austausch über meine Projekte erreichst du mich auf [LinkedIn](https://www.linkedin.com/in/luca-krojer-9b2302268/).
+The project write-ups are in German. I speak German and English. You can reach me on [LinkedIn](https://www.linkedin.com/in/luca-krojer-9b2302268/).
