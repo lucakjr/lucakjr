@@ -1,6 +1,6 @@
 # Luca Krojer · AI Engineering
 
-I build applications with language models, develop tools for AI agents, and automate workflows. I work with coding agents and test the results against real use cases. Does an assistant recommend a company without being prompted by name? Can a document scanner tell the sender from another company mentioned on the page?
+I build applications with language models, develop tools for AI agents, and automate workflows. I work with coding agents and test the results against real use cases.
 
 | Project | A closer look |
 | --- | --- |
