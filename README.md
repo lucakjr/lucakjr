@@ -1,4 +1,4 @@
-# Luca Krojer · AI Engineering
+# Luca Krojer
 
 I build applications with language models, develop tools for AI agents, and automate workflows. I work with coding agents and test the results against real use cases.
 
